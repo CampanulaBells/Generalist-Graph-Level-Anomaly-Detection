@@ -1,0 +1,7 @@
+{
+  "seed": 0,
+  "optimizer": "L-BFGS-B",
+  "epochs": 300,
+  "lr": 0.01,
+  "margin": 2.0
+}
